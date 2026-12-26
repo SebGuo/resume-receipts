@@ -4,6 +4,11 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/resume-receipts/archive/refs/heads/main.zip)
 
+> [!TIP]
+> **[免费查看案例](EXAMPLES.md)**  
+> 跨岗位核对简历证据  
+> **[查看 Evidence-First Resume Pro · $14.99](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_resumereceipts_1)**
+
 五项英文简历审阅技能，帮你核实业绩、说明个人贡献并准备金融科技面试。
 
 [Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/#resume-receipts) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
