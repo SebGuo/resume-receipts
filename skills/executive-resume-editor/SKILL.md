@@ -13,3 +13,15 @@ Select three complementary examples: product ownership, resource allocation, com
 Return a one-sentence positioning judgement, three edits ordered by hiring relevance and a short list of claims a hiring manager may challenge. Keep a proposed summary under 50 words. Do not upgrade titles or assert P&L ownership without evidence.
 
 Example: replace “Managed a team of 30” with “Coordinated 30 colleagues across seven departments” when the evidence is cross-team coordination only.
+
+## Decision checks
+
+Build a decision map of authority, resources, collaborators and outcome. For individual contributors lead with the design choice. For managers surface delegation or resource allocation only where proven. Provide a one-line version and a fuller bullet, both retaining scope. Distinguish project leadership from direct reports.
+
+## Worked example
+
+I coordinated eight peers. Draft a leadership bullet.
+
+Use coordinated and preserve the peer relationship.
+
+**Boundary case** — The team size is unknown. Omit the headcount and describe the decision.

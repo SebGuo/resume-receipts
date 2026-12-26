@@ -13,3 +13,15 @@ Check that each edit preserves currencies, periods, units, estimates, comparison
 Return a small set of original and suggested lines with a short reason for each substantive edit. Leave effective wording alone. If a number needs clarification, quote the ambiguous phrase and say what is missing.
 
 Example: “Provided support to regional teams in the implementation of the rollout” becomes “Supported regional teams during rollout.” “Led the global rollout” would change the level of responsibility.
+
+## Decision checks
+
+Underline the verb, object and evidence before editing. Replace “leveraged insights” with the observed action such as “compared renewal rates”. Replace “drove alignment” with “agreed a launch date with sales” only when documented. Return before, after and a fact-preservation note. Keep specialist terms the reader needs.
+
+## Worked example
+
+Simplify “utilised SQL to review invoices”.
+
+Reviewed invoices using SQL. Preserve the tool.
+
+**Boundary case** — The original says the change may reduce costs. Retain the uncertainty.

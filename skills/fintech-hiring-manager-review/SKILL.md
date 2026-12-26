@@ -9,3 +9,15 @@ Read the first screen and first CV page as a recruiter. Identify the role, owner
 - Assess customer problem, commercial economics, process design, analytical rigour, launch ownership, risk controls and ability to scale. For each, cite a concrete source, personal contribution, counterfactual or baseline, limitation and follow-up question.
 - Separate a missing skill from missing evidence of that skill. Do not convert course tools to employment claims. Never score personal attributes unrelated to role requirements.
 - Give three evidence-backed changes in priority order, one brief British-English rewrite and two interview probes. Avoid fictitious hiring probabilities, claimed insider preferences or invented thresholds. No applications or communications.
+
+## Decision checks
+
+Run two passes. A recruiter checks minimum requirements and clarity in the first screen. A hiring manager probes ownership, trade-offs and controls. For each pass quote one supporting line and one uncertainty. Finish with a question that could reverse the decision. Avoid personal characteristics and invented hiring probabilities.
+
+## Worked example
+
+Would an analyst CV saying only “owned growth” pass both screens?
+
+Separate missing role keywords from missing decision evidence.
+
+**Boundary case** — There is no job description. Give provisional questions and defer a fit verdict.

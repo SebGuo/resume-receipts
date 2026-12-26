@@ -1,37 +1,62 @@
 [
   {
-    "skill": "career-evidence-register",
-    "accept": "Which claims in this CV have dated supporting evidence?",
-    "accept_zh": "追溯简历成果的数据来源和时间范围",
-    "reject": "Compare the title on my CV against the supplied portfolio extract.",
-    "route_instead": "career-consistency-auditor"
-  },
-  {
     "skill": "career-consistency-auditor",
-    "accept": "Compare the title on my CV against the supplied portfolio extract.",
-    "accept_zh": "比对简历、个人站和 GitHub 的职称与数字",
-    "reject": "Does this director CV show who controlled the budget?",
-    "route_instead": "executive-resume-editor"
+    "accept": "CV says May, site says June. Which start is supported?",
+    "accept_zh": "简历五月入职，官网写六月，核对时间。",
+    "expected": "Flag the month conflict and request the dated source before editing.",
+    "boundary": "Both sources give only the year.",
+    "boundary_expected": "Report insufficient precision for a month check.",
+    "reject": "Rank an invoice and a recollection for the same cost.",
+    "reject_zh": "发票和口述成本不同，怎么登记证据？",
+    "route_instead": "career-evidence-register",
+    "sha256": "fa6395540b8f43b2c5183c7e4ccdef957e10445005d809de04959537bea0d4ef"
   },
   {
-    "skill": "executive-resume-editor",
-    "accept": "Does this director CV show who controlled the budget?",
-    "accept_zh": "区分决策权、预算权和协作责任",
-    "reject": "Shorten this clumsy English CV sentence without changing ownership.",
-    "route_instead": "cv-plain-english"
-  },
-  {
-    "skill": "cv-plain-english",
-    "accept": "Shorten this clumsy English CV sentence without changing ownership.",
-    "accept_zh": "精简英文简历并保留事实限定",
-    "reject": "Assess this application against the supplied fintech operations role.",
-    "route_instead": "fintech-hiring-manager-review"
+    "skill": "career-evidence-register",
+    "accept": "Rank an invoice and a recollection for the same cost.",
+    "accept_zh": "发票和口述成本不同，怎么登记证据？",
+    "expected": "Rank the matching invoice higher and retain the disagreement.",
+    "boundary": "The invoice includes another event.",
+    "boundary_expected": "Split the scope or mark the claim unresolved.",
+    "reject": "Would an analyst CV saying only “owned growth” pass both screens?",
+    "reject_zh": "分析师只写主导增长，两轮筛选各缺什么？",
+    "route_instead": "fintech-hiring-manager-review",
+    "sha256": "02cc7e1e5cc137e26348407e231fbf5e6c39cdba2459b4c83f41b0afe2dc51b0"
   },
   {
     "skill": "fintech-hiring-manager-review",
-    "accept": "Assess this application against the supplied fintech operations role.",
-    "accept_zh": "按金融科技岗位要求审阅候选人的证据",
-    "reject": "Which claims in this CV have dated supporting evidence?",
-    "route_instead": "career-evidence-register"
+    "accept": "Would an analyst CV saying only “owned growth” pass both screens?",
+    "accept_zh": "分析师只写主导增长，两轮筛选各缺什么？",
+    "expected": "Separate missing role keywords from missing decision evidence.",
+    "boundary": "There is no job description.",
+    "boundary_expected": "Give provisional questions and defer a fit verdict.",
+    "reject": "I coordinated eight peers. Draft a leadership bullet.",
+    "reject_zh": "协调八名同事，怎么体现领导力？",
+    "route_instead": "executive-resume-editor",
+    "sha256": "862fa5d6539caf76af3c316ffd45464e40389ed7e64a1b60d846eb69974d8faa"
+  },
+  {
+    "skill": "executive-resume-editor",
+    "accept": "I coordinated eight peers. Draft a leadership bullet.",
+    "accept_zh": "协调八名同事，怎么体现领导力？",
+    "expected": "Use coordinated and preserve the peer relationship.",
+    "boundary": "The team size is unknown.",
+    "boundary_expected": "Omit the headcount and describe the decision.",
+    "reject": "Simplify “utilised SQL to review invoices”.",
+    "reject_zh": "把利用 SQL 进行发票审查改得简洁。",
+    "route_instead": "cv-plain-english",
+    "sha256": "c69ebadc7d718e18e7dd04c8a2485252115ecae106ff68a75897b362924a37c6"
+  },
+  {
+    "skill": "cv-plain-english",
+    "accept": "Simplify “utilised SQL to review invoices”.",
+    "accept_zh": "把利用 SQL 进行发票审查改得简洁。",
+    "expected": "Reviewed invoices using SQL. Preserve the tool.",
+    "boundary": "The original says the change may reduce costs.",
+    "boundary_expected": "Retain the uncertainty.",
+    "reject": "CV says May, site says June. Which start is supported?",
+    "reject_zh": "简历五月入职，官网写六月，核对时间。",
+    "route_instead": "career-consistency-auditor",
+    "sha256": "ab1aedb1fe388e4b87267576e8479370211981f6b1609be316bfc6fdb0c57fce"
   }
 ]
