@@ -4,6 +4,11 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/resume-receipts/archive/refs/heads/main.zip)
 
+> [!TIP]
+> **[Try the free example](EXAMPLES.md)**  
+> Track CV claims across applications  
+> **[View Evidence-First Resume Pro · $14.99](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_resumereceipts_0)**
+
 Five resume review skills for checking CV claims, explaining individual contributions and preparing for fintech interviews.
 
 By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://sebguo.github.io/agent-skills/#resume-receipts) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
@@ -32,13 +37,9 @@ Review the [instructions](skills/career-evidence-register/SKILL.md) before insta
 | [cv-plain-english](skills/cv-plain-english/SKILL.md) | Shorten this clumsy English CV sentence without changing ownership. |
 | [fintech-hiring-manager-review](skills/fintech-hiring-manager-review/SKILL.md) | Assess this application against the supplied fintech operations role. |
 
-## Optional workflow for repeat use
+**[Track CV claims across applications · $14.99](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_resumereceipts_0_example)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
 
-Use the free prompts above for a one-off check. The paid workflow includes a claim ledger and an offline keyword comparison across role versions.
-
-[Trace CV claims to sources and compare role versions · $14.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/evidence-first-resume-pro&utm_source=resumereceipts) · [Resume + interview bundle](https://www.agensi.io/bundles/fintech-career-kit)
-
-I may earn a commission if you sign up through a skill link and make a qualifying purchase.
+[Fintech Career Kit · $19.99](https://www.agensi.io/bundles/fintech-career-kit) includes resume and interview practice.
 
 ## Verify your copy
 
