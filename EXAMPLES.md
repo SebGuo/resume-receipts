@@ -21,3 +21,8 @@ The figures support a 15% reduction. The notes establish your role in comparing 
 Open [the test cases](tests/routes.json). Run each English and Chinese positive prompt in a clean session and record which skill was chosen. For the negative prompt, expect the skill named in `route_instead`. Record a miss if the original skill takes over. Keep skipped trials separate from failures.
 
 [Back to the guide](README.md) · [中文指南](README.zh-CN.md)
+
+> [!TIP]
+> **Need to repeat this with your own data?**  
+> Track CV claims across applications  
+> **[View Evidence-First Resume Pro · $14.99](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_resumereceipts_example_end)**
