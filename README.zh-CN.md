@@ -4,6 +4,10 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/resume-receipts/archive/refs/heads/main.zip)
 
+五项英文简历审阅技能，帮你核实业绩、说明个人贡献并准备金融科技面试。
+
+[Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/#resume-receipts) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
+
 > 团队把成本从 10 万英镑降到 8.5 万。我负责比价，可以写成“我节省了 1.5 万英镑”吗？
 
 **负责供应商报价对比，所在团队将成本降低了 15%。**

@@ -4,6 +4,10 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/resume-receipts/archive/refs/heads/main.zip)
 
+Five resume review skills for checking CV claims, explaining individual contributions and preparing for fintech interviews.
+
+By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://sebguo.github.io/agent-skills/#resume-receipts) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
+
 > My team cut costs from £100k to £85k. I compared supplier quotes. Can I write “I saved £15k”?
 
 **Compared supplier quotes as part of a team that reduced costs by 15%.**
