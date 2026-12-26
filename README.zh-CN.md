@@ -4,6 +4,10 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/resume-receipts/archive/refs/heads/main.zip)
 
+<a href="https://www.agensi.io/skills/career-evidence-checker?utm_source=github_icon"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/career-evidence-checker.png" alt="Career Evidence Checker" title="Career Evidence Checker"></a> <a href="https://sebguo.github.io/agent-skills/media/evidence-first-resume-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/evidence-first-resume-pro.png" alt="Evidence-First Resume Pro" title="Evidence-First Resume Pro"></a>
+
+**[观看 30 秒演示 ↗](https://sebguo.github.io/agent-skills/#demo-evidence-first-resume-pro)**
+
 > [!TIP]
 > **[免费查看案例](EXAMPLES.md)**  
 > 跨岗位核对简历证据  
