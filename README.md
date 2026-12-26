@@ -32,6 +32,14 @@ Review the [instructions](skills/career-evidence-register/SKILL.md) before insta
 | [cv-plain-english](skills/cv-plain-english/SKILL.md) | Shorten this clumsy English CV sentence without changing ownership. |
 | [fintech-hiring-manager-review](skills/fintech-hiring-manager-review/SKILL.md) | Assess this application against the supplied fintech operations role. |
 
+## Optional workflow for repeat use
+
+Use the free prompts above for a one-off check. The paid workflow includes a claim ledger and an offline keyword comparison across role versions.
+
+[Trace CV claims to sources and compare role versions · $14.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/evidence-first-resume-pro&utm_source=resumereceipts) · [Resume + interview bundle](https://www.agensi.io/bundles/fintech-career-kit)
+
+I may earn a commission if you sign up through a skill link and make a qualifying purchase.
+
 ## Verify your copy
 
 Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test cases](tests/routes.json) offline. Test model behaviour separately using the [examples](EXAMPLES.md).
