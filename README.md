@@ -5,6 +5,7 @@
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/resume-receipts/archive/refs/heads/main.zip)
 
 > [!TIP]
+> **[Check resume percentages for free](https://sebguo.github.io/agent-skills/resume-metrics/?src=receipts)** · 4% to 8% means +4 points or +100% relative.  
 > **[Try the free example](EXAMPLES.md)**  
 > Track CV claims across applications  
 > **[View Evidence-First Resume Pro · $14.99](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_resumereceipts_0)**
