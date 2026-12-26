@@ -1,2 +1,35 @@
-# resume-receipts
-Can you defend every number on your resume? Five agent skills for CV evidence, plain English and interview prep.
+# Resume Receipts
+
+**Can you defend every number on your CV?**
+
+[简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/resume-receipts/archive/refs/heads/main.zip)
+
+> My team cut costs from £100k to £85k. I compared supplier quotes. Can I write “I saved £15k”?
+
+**Compared supplier quotes as part of a team that reduced costs by 15%.**
+
+The figures support a 15% reduction. The notes establish your role in comparing quotes. Claiming sole credit would need more evidence.
+
+## Try one skill
+
+```sh
+npx skills add SebGuo/resume-receipts --skill career-evidence-register
+```
+
+Review the [instructions](skills/career-evidence-register/SKILL.md) before installing. The command uses the [Skills CLI](https://github.com/vercel-labs/skills). To try it manually, copy the selected folder to your project’s `.agents/skills/` or `.claude/skills/` directory. Start a new session and try the example above with fictional data.
+
+## Choose by task
+
+| Skill | Example request |
+|---|---|
+| [career-evidence-register](skills/career-evidence-register/SKILL.md) | Which claims in this CV have dated supporting evidence? |
+| [career-consistency-auditor](skills/career-consistency-auditor/SKILL.md) | Compare the title on my CV against the supplied portfolio extract. |
+| [executive-resume-editor](skills/executive-resume-editor/SKILL.md) | Does this director CV show who controlled the budget? |
+| [cv-plain-english](skills/cv-plain-english/SKILL.md) | Shorten this clumsy English CV sentence without changing ownership. |
+| [fintech-hiring-manager-review](skills/fintech-hiring-manager-review/SKILL.md) | Assess this application against the supplied fintech operations role. |
+
+## Verify your copy
+
+Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test cases](tests/routes.json) offline. Test model behaviour separately using the [examples](EXAMPLES.md).
+
+[All 16 skills](https://github.com/SebGuo/fintech-agent-skills) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)

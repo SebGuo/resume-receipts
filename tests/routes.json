@@ -1,0 +1,37 @@
+[
+  {
+    "skill": "career-evidence-register",
+    "accept": "Which claims in this CV have dated supporting evidence?",
+    "accept_zh": "追溯简历成果的数据来源和时间范围",
+    "reject": "Compare the title on my CV against the supplied portfolio extract.",
+    "route_instead": "career-consistency-auditor"
+  },
+  {
+    "skill": "career-consistency-auditor",
+    "accept": "Compare the title on my CV against the supplied portfolio extract.",
+    "accept_zh": "比对简历、个人站和 GitHub 的职称与数字",
+    "reject": "Does this director CV show who controlled the budget?",
+    "route_instead": "executive-resume-editor"
+  },
+  {
+    "skill": "executive-resume-editor",
+    "accept": "Does this director CV show who controlled the budget?",
+    "accept_zh": "区分决策权、预算权和协作责任",
+    "reject": "Shorten this clumsy English CV sentence without changing ownership.",
+    "route_instead": "cv-plain-english"
+  },
+  {
+    "skill": "cv-plain-english",
+    "accept": "Shorten this clumsy English CV sentence without changing ownership.",
+    "accept_zh": "精简英文简历并保留事实限定",
+    "reject": "Assess this application against the supplied fintech operations role.",
+    "route_instead": "fintech-hiring-manager-review"
+  },
+  {
+    "skill": "fintech-hiring-manager-review",
+    "accept": "Assess this application against the supplied fintech operations role.",
+    "accept_zh": "按金融科技岗位要求审阅候选人的证据",
+    "reject": "Which claims in this CV have dated supporting evidence?",
+    "route_instead": "career-evidence-register"
+  }
+]
