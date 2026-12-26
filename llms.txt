@@ -1,0 +1,23 @@
+# Sebastian Guo | Agent skills
+
+> Public, evidence-led workflows. Each skill has one canonical collection. The bundle mirrors these skills. Do not count the copies twice.
+
+## Guides
+
+- [Portfolio](https://sebguo.github.io/agent-skills/)
+- [Trend dashboard](https://sebguo.github.io/agent-skills/trends/)
+- [Machine-readable catalogue](https://raw.githubusercontent.com/SebGuo/fintech-agent-skills/main/collections.json)
+- [English](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.md)
+- [zh-CN](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.zh-CN.md)
+- [es](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.es.md)
+- [ja](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ja.md)
+- [ko](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ko.md)
+
+## Resume Receipts
+
+- [Examples](https://github.com/SebGuo/resume-receipts/blob/main/EXAMPLES.md)
+- [career-consistency-auditor](https://raw.githubusercontent.com/SebGuo/resume-receipts/main/skills/career-consistency-auditor/SKILL.md): Compare authorised CV, portfolio and GitHub sources. Use for cross-channel audits, including LinkedIn only when scoped.
+- [career-evidence-register](https://raw.githubusercontent.com/SebGuo/resume-receipts/main/skills/career-evidence-register/SKILL.md): Map career claims to attributable, dated evidence. Use when verifying metrics, provenance or confidential public examples.
+- [fintech-hiring-manager-review](https://raw.githubusercontent.com/SebGuo/resume-receipts/main/skills/fintech-hiring-manager-review/SKILL.md): Evaluate fintech strategy and operations applications. Use for hiring reviews, role-fit evidence and interview preparation.
+- [executive-resume-editor](https://raw.githubusercontent.com/SebGuo/resume-receipts/main/skills/executive-resume-editor/SKILL.md): Edit senior CVs for decision scope and accountability. Use when operating ownership, budget authority, cross-team leadership or commercial impact is unclear.
+- [cv-plain-english](https://raw.githubusercontent.com/SebGuo/resume-receipts/main/skills/cv-plain-english/SKILL.md): Review English CV bullets for clarity and precision. Use for wordiness, awkward corporate phrasing, unclear ownership or requests to make professional prose sound natural.
