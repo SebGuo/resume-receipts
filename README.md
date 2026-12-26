@@ -4,6 +4,10 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/resume-receipts/archive/refs/heads/main.zip)
 
+<a href="https://www.agensi.io/skills/career-evidence-checker?utm_source=github_icon"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/career-evidence-checker.png" alt="Career Evidence Checker" title="Career Evidence Checker"></a> <a href="https://sebguo.github.io/agent-skills/media/evidence-first-resume-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/evidence-first-resume-pro.png" alt="Evidence-First Resume Pro" title="Evidence-First Resume Pro"></a>
+
+**[Watch 30s demos ↗](https://sebguo.github.io/agent-skills/#demo-evidence-first-resume-pro)**
+
 > [!TIP]
 > **[Check resume percentages for free](https://sebguo.github.io/agent-skills/resume-metrics/?src=receipts)** · 4% to 8% means +4 points or +100% relative.  
 > **[Try the free example](EXAMPLES.md)**  
