@@ -4,14 +4,14 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/resume-receipts/archive/refs/heads/main.zip)
 
-<a href="https://www.agensi.io/skills/career-evidence-checker?utm_source=github_icon"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/career-evidence-checker.png" alt="Career Evidence Checker" title="Career Evidence Checker"></a> <a href="https://sebguo.github.io/agent-skills/media/evidence-first-resume-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/evidence-first-resume-pro.png" alt="Evidence-First Resume Pro" title="Evidence-First Resume Pro"></a>
+<a href="https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/career-evidence-checker&amp;utm_source=gh_receipts_zh_career1"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/career-evidence-checker.png" alt="Career Evidence Checker" title="Career Evidence Checker"></a> <a href="https://sebguo.github.io/agent-skills/media/evidence-first-resume-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/evidence-first-resume-pro.png" alt="Evidence-First Resume Pro" title="Evidence-First Resume Pro"></a>
 
 **[观看 30 秒演示 ↗](https://sebguo.github.io/agent-skills/#demo-evidence-first-resume-pro)**
 
 > [!TIP]
 > **[免费查看案例](EXAMPLES.md)**  
 > 跨岗位核对简历证据  
-> **[查看 Evidence-First Resume Pro · $14.99](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_resumereceipts_1)**
+> **[查看 Evidence-First Resume Pro · $14.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/evidence-first-resume-pro&utm_source=gh_receipts_zh_evidence2)**
 
 五项英文简历审阅技能，帮你核实业绩、说明个人贡献并准备金融科技面试。
 
@@ -48,3 +48,5 @@ npx skills add SebGuo/resume-receipts --skill career-evidence-register
 [全部技能](https://github.com/SebGuo/fintech-agent-skills) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)
 
 [配对评测说明](tests/USAGE.md) · 含中英文测试、边界案例及版本校验。
+
+我销售这些工具，通过推广链接完成符合条件的购买时，我可能获得佣金。
