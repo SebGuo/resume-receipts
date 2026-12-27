@@ -4,7 +4,7 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/resume-receipts/archive/refs/heads/main.zip)
 
-<a href="https://www.agensi.io/skills/career-evidence-checker?utm_source=github_icon"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/career-evidence-checker.png" alt="Career Evidence Checker" title="Career Evidence Checker"></a> <a href="https://sebguo.github.io/agent-skills/media/evidence-first-resume-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/evidence-first-resume-pro.png" alt="Evidence-First Resume Pro" title="Evidence-First Resume Pro"></a>
+<a href="https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/career-evidence-checker&amp;utm_source=gh_receipts_en_career1"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/career-evidence-checker.png" alt="Career Evidence Checker" title="Career Evidence Checker"></a> <a href="https://sebguo.github.io/agent-skills/media/evidence-first-resume-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/evidence-first-resume-pro.png" alt="Evidence-First Resume Pro" title="Evidence-First Resume Pro"></a>
 
 **[Watch 30s demos ↗](https://sebguo.github.io/agent-skills/#demo-evidence-first-resume-pro)**
 
@@ -12,7 +12,7 @@
 > **[Check resume percentages for free](https://sebguo.github.io/agent-skills/resume-metrics/?src=receipts)** · 4% to 8% means +4 points or +100% relative.  
 > **[Try the free example](EXAMPLES.md)**  
 > Track CV claims across applications  
-> **[View Evidence-First Resume Pro · $14.99](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_resumereceipts_0)**
+> **[View Evidence-First Resume Pro · $14.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/evidence-first-resume-pro&utm_source=gh_receipts_en_evidence2)**
 
 Five resume review skills for checking CV claims, explaining individual contributions and preparing for fintech interviews.
 
@@ -42,9 +42,9 @@ Review the [instructions](skills/career-evidence-register/SKILL.md) before insta
 | [cv-plain-english](skills/cv-plain-english/SKILL.md) | Shorten this clumsy English CV sentence without changing ownership. |
 | [fintech-hiring-manager-review](skills/fintech-hiring-manager-review/SKILL.md) | Assess this application against the supplied fintech operations role. |
 
-**[Track CV claims across applications · $14.99](https://www.agensi.io/skills/evidence-first-resume-pro?utm_source=gh_resumereceipts_0_example)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
+**[Track CV claims across applications · $14.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/evidence-first-resume-pro&utm_source=gh_receipts_en_evidence3)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
 
-[Fintech Career Kit · $19.99](https://www.agensi.io/bundles/fintech-career-kit) includes resume and interview practice.
+[Fintech Career Kit · $19.99](https://www.agensi.io/bundles/fintech-career-kit?utm_source=receipts_bundle) includes resume and interview practice.
 
 ## Verify your copy
 
@@ -53,3 +53,5 @@ Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test ca
 [All skills](https://github.com/SebGuo/fintech-agent-skills) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)
 
 [Paired evaluation guide](tests/USAGE.md) · Includes bilingual prompts, boundary cases and release checksums.
+
+I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
